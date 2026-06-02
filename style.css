@@ -1,0 +1,13 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  text-align: left;
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 40px;
+  line-height: 1.8;
+  color: #000;
+}
+
+p {
+  margin-bottom: 1.5em;
+}
